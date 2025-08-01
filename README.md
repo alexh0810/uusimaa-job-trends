@@ -75,7 +75,26 @@ streamlit run app.py
 jupyter notebook notebooks/eda.ipynb
 ```
 
-## 📊 Data Schema
+### Data Source
+
+This pipeline uses official Finnish job market data from the [Finnish Open Data Portal](https://www.avoindata.fi/data/en_GB/dataset/tyopaikat-uudellamaalla-alueella-tyossakayvat-toimialan-tol-2008-mukaan).
+
+**Dataset Details:**
+
+- **Title**: Jobs in Uusimaa (area employed) by industry (TOL 2008) 31.12.2007-
+- **Publisher**: Helsingin kaupunginkanslia (Helsinki City Office)
+- **Maintainer**: [tilastotietokannat@hel.fi](mailto:tilastotietokannat@hel.fi)
+- **Website**: [Helsinki City Statistics](https://kaupunkitieto.hel.fi/fi/helsingin-tilastotietokannat)
+- **License**: Creative Commons Attribution 4.0 International License
+- **Update Frequency**: Yearly
+- **Last Modified**: 16.04.2025
+
+**Geographical Coverage:**
+
+- Helsinki, Espoo, Vantaa, Kauniainen
+- Hyvinkää, Järvenpää, Kerava, Kirkkonummi, Mäntsälä
+- Nurmijärvi, Pornainen, Sipoo, Tuusula, Vihti
+- Raasepori, Loviisa, Porvoo
 
 ### Input Data (Finnish Statistics Format)
 
